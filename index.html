@@ -9,12 +9,7 @@
 <link rel="stylesheet" href="style.css">
 
 <style>
-:root {
---orange:#ff7628;
---purple:#a879ff;
---bg:#0d0d12;
---panel:#1b1b25;
-}
+:root{--orange:#ff7628;--purple:#a879ff;--bg:#0d0d12;--panel:#1b1b25}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:white;font-family:Tahoma,sans-serif;line-height:1.8}
@@ -42,16 +37,11 @@ section h2{border-right:5px solid var(--orange);padding-right:12px}
 .purple{color:var(--purple)}
 #searchResult{color:var(--purple);font-weight:bold}
 footer{text-align:center;background:#191923;padding:25px;color:#aaa;border-top:1px solid #333}
-@media(max-width:600px){
-header{flex-direction:column;gap:15px}
-.hero h1{font-size:34px}
-nav{justify-content:center}
-}
+@media(max-width:600px){header{flex-direction:column;gap:15px}.hero h1{font-size:34px}nav{justify-content:center}}
 </style>
 </head>
 
 <body>
-
 <header>
 <div class="logo"><span>ARMOND</span> FOOTBALL</div>
 <nav>
@@ -65,16 +55,13 @@ nav{justify-content:center}
 </header>
 
 <main>
-
 <div class="hero" id="home">
 <h1>دنیای <span>فوتبال</span></h1>
 <p>همه چیز درباره فوتبال ایران و جهان</p>
-
 <div class="search-box">
 <input type="text" id="footballSearch" placeholder="نام تیم یا بازیکن را جست‌وجو کن..." onkeydown="if(event.key==='Enter') searchFootball()">
 <button onclick="searchFootball()">جست‌وجو 🔍</button>
 </div>
-
 <p id="searchResult"></p>
 <a href="leagues.html" class="btn">ورود به دنیای فوتبال</a>
 </div>
@@ -84,40 +71,27 @@ nav{justify-content:center}
 <div class="cards">
 
 <a class="card" href="premier-league.html">
-<div class="icon">🏴</div>
-<h3>Premier League</h3>
-<p>لیگ برتر انگلیس</p>
-<p>مشاهده صفحه اختصاصی ←</p>
+<div class="icon">🏴</div><h3>Premier League</h3><p>لیگ برتر انگلیس</p>
+</a>
+
+<a class="card" href="la-liga.html">
+<div class="icon">🇪🇸</div><h3>La Liga</h3><p>لیگ اسپانیا</p>
 </a>
 
 <a class="card" href="leagues.html">
-<div class="icon">🇪🇸</div>
-<h3>La Liga</h3>
-<p>لیگ اسپانیا</p>
+<div class="icon">🇩🇪</div><h3>Bundesliga</h3><p>لیگ آلمان</p>
 </a>
 
 <a class="card" href="leagues.html">
-<div class="icon">🇩🇪</div>
-<h3>Bundesliga</h3>
-<p>لیگ آلمان</p>
+<div class="icon">🇮🇹</div><h3>Serie A</h3><p>لیگ ایتالیا</p>
 </a>
 
 <a class="card" href="leagues.html">
-<div class="icon">🇮🇹</div>
-<h3>Serie A</h3>
-<p>لیگ ایتالیا</p>
+<div class="icon">🇮🇷</div><h3>لیگ برتر ایران</h3><p>Persian Gulf Pro League</p>
 </a>
 
 <a class="card" href="leagues.html">
-<div class="icon">🇮🇷</div>
-<h3>لیگ برتر ایران</h3>
-<p>Persian Gulf Pro League</p>
-</a>
-
-<a class="card" href="leagues.html">
-<div class="icon">🌍</div>
-<h3>Champions League</h3>
-<p>لیگ قهرمانان اروپا</p>
+<div class="icon">🌍</div><h3>Champions League</h3><p>لیگ قهرمانان اروپا</p>
 </a>
 
 </div>
@@ -156,7 +130,6 @@ nav{justify-content:center}
 <h2>درباره <span class="purple">ARMOND FOOTBALL</span></h2>
 <p>یک سایت فوتبالی برای عاشقان فوتبال؛ از لیگ ایران تا بزرگ‌ترین رقابت‌های جهان.</p>
 </section>
-
 </main>
 
 <footer>

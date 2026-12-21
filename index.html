@@ -6,190 +6,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="ARMOND FOOTBALL - دنیای فوتبال ایران و جهان">
 <title>ARMOND FOOTBALL | دنیای فوتبال</title>
-
 <link rel="stylesheet" href="style.css">
 
 <style>
 :root {
-    --orange: #ff7628;
-    --purple: #a879ff;
-    --bg: #0d0d12;
-    --panel: #1b1b25;
+--orange:#ff7628;
+--purple:#a879ff;
+--bg:#0d0d12;
+--panel:#1b1b25;
 }
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    background: var(--bg);
-    color: white;
-    font-family: Tahoma, sans-serif;
-    line-height: 1.8;
-}
-
-header {
-    background: #191923;
-    padding: 18px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    border-bottom: 2px solid var(--orange);
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-.logo {
-    font-size: 23px;
-    font-weight: bold;
-    direction: ltr;
-}
-
-.logo span {
-    color: var(--orange);
-}
-
-nav {
-    display: flex;
-    gap: 18px;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: var(--orange);
-}
-
-.hero {
-    text-align: center;
-    padding: 95px 20px;
-    background: linear-gradient(135deg, #28163d, #111116, #3c2014);
-}
-
-.hero h1 {
-    font-size: 48px;
-}
-
-.hero h1 span {
-    color: var(--orange);
-}
-
-.hero p {
-    color: #ccc;
-}
-
-.search-box {
-    margin: 25px auto;
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.search-box input {
-    width: 300px;
-    max-width: 90%;
-    padding: 14px;
-    border-radius: 10px;
-    border: none;
-    outline: none;
-}
-
-.search-box button,
-.btn {
-    background: var(--orange);
-    color: #111;
-    padding: 13px 22px;
-    border-radius: 10px;
-    border: none;
-    font-weight: bold;
-    cursor: pointer;
-    text-decoration: none;
-}
-
-.search-box button:hover,
-.btn:hover {
-    background: var(--purple);
-}
-
-section {
-    padding: 40px 7%;
-}
-
-section h2 {
-    border-right: 5px solid var(--orange);
-    padding-right: 12px;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 20px;
-}
-
-.card {
-    background: var(--panel);
-    padding: 24px;
-    border-radius: 15px;
-    border: 1px solid #333;
-    transition: .25s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    border-color: var(--orange);
-}
-
-.card h3 {
-    color: var(--orange);
-}
-
-.icon {
-    font-size: 35px;
-}
-
-.purple {
-    color: var(--purple);
-}
-
-#searchResult {
-    color: var(--purple);
-    font-weight: bold;
-}
-
-footer {
-    text-align: center;
-    background: #191923;
-    padding: 25px;
-    color: #aaa;
-    border-top: 1px solid #333;
-}
-
-@media(max-width: 600px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .hero h1 {
-        font-size: 34px;
-    }
-
-    nav {
-        justify-content: center;
-    }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:white;font-family:Tahoma,sans-serif;line-height:1.8}
+header{background:#191923;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:2px solid var(--orange);position:sticky;top:0;z-index:10}
+.logo{font-size:23px;font-weight:bold;direction:ltr}
+.logo span{color:var(--orange)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--orange)}
+.hero{text-align:center;padding:95px 20px;background:linear-gradient(135deg,#28163d,#111116,#3c2014)}
+.hero h1{font-size:48px}
+.hero h1 span{color:var(--orange)}
+.hero p{color:#ccc}
+.search-box{margin:25px auto;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.search-box input{width:300px;max-width:90%;padding:14px;border-radius:10px;border:none;outline:none}
+.search-box button,.btn{background:var(--orange);color:#111;padding:13px 22px;border-radius:10px;border:none;font-weight:bold;cursor:pointer;text-decoration:none}
+.search-box button:hover,.btn:hover{background:var(--purple)}
+section{padding:40px 7%}
+section h2{border-right:5px solid var(--orange);padding-right:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{display:block;background:var(--panel);padding:24px;border-radius:15px;border:1px solid #333;transition:.25s;color:white;text-decoration:none}
+.card:hover{transform:translateY(-5px);border-color:var(--orange)}
+.card h3{color:var(--orange)}
+.icon{font-size:35px}
+.purple{color:var(--purple)}
+#searchResult{color:var(--purple);font-weight:bold}
+footer{text-align:center;background:#191923;padding:25px;color:#aaa;border-top:1px solid #333}
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+.hero h1{font-size:34px}
+nav{justify-content:center}
 }
 </style>
 </head>
@@ -197,172 +53,118 @@ footer {
 <body>
 
 <header>
-    <div class="logo"><span>ARMOND</span> FOOTBALL</div>
-
-    <nav>
-        <a href="#home">خانه</a>
-        <a href="#leagues">لیگ‌ها</a>
-        <a href="#news">اخبار</a>
-        <a href="#teams">تیم‌ها</a>
-        <a href="#players">بازیکنان</a>
-        <a href="#about">درباره ما</a>
-    </nav>
+<div class="logo"><span>ARMOND</span> FOOTBALL</div>
+<nav>
+<a href="#home">خانه</a>
+<a href="leagues.html">لیگ‌ها</a>
+<a href="news.html">اخبار</a>
+<a href="teams.html">تیم‌ها</a>
+<a href="players.html">بازیکنان</a>
+<a href="contact.html">ارتباط با ما</a>
+</nav>
 </header>
 
 <main>
 
 <div class="hero" id="home">
-    <h1>دنیای <span>فوتبال</span></h1>
-    <p>همه چیز درباره فوتبال ایران و جهان</p>
+<h1>دنیای <span>فوتبال</span></h1>
+<p>همه چیز درباره فوتبال ایران و جهان</p>
 
-    <div class="search-box">
-        <input type="text" id="footballSearch"
-        placeholder="نام تیم یا بازیکن را جست‌وجو کن..."
-        onkeydown="if(event.key==='Enter') searchFootball()">
+<div class="search-box">
+<input type="text" id="footballSearch" placeholder="نام تیم یا بازیکن را جست‌وجو کن..." onkeydown="if(event.key==='Enter') searchFootball()">
+<button onclick="searchFootball()">جست‌وجو 🔍</button>
+</div>
 
-        <button onclick="searchFootball()">جست‌وجو 🔍</button>
-    </div>
-
-    <p id="searchResult"></p>
-
-    <a href="#leagues" class="btn">ورود به دنیای فوتبال</a>
+<p id="searchResult"></p>
+<a href="leagues.html" class="btn">ورود به دنیای فوتبال</a>
 </div>
 
 <section id="leagues">
-    <h2>🏆 لیگ‌های فوتبال</h2>
+<h2>🏆 لیگ‌های فوتبال</h2>
+<div class="cards">
 
-    <div class="cards">
-        <div class="card">
-            <div class="icon">🏴</div>
-            <h3>Premier League</h3>
-            <p>لیگ برتر انگلیس</p>
-        </div>
+<a class="card" href="premier-league.html">
+<div class="icon">🏴</div>
+<h3>Premier League</h3>
+<p>لیگ برتر انگلیس</p>
+<p>مشاهده صفحه اختصاصی ←</p>
+</a>
 
-        <div class="card">
-            <div class="icon">🇪🇸</div>
-            <h3>La Liga</h3>
-            <p>لیگ اسپانیا</p>
-        </div>
+<a class="card" href="leagues.html">
+<div class="icon">🇪🇸</div>
+<h3>La Liga</h3>
+<p>لیگ اسپانیا</p>
+</a>
 
-        <div class="card">
-            <div class="icon">🇩🇪</div>
-            <h3>Bundesliga</h3>
-            <p>لیگ آلمان</p>
-        </div>
+<a class="card" href="leagues.html">
+<div class="icon">🇩🇪</div>
+<h3>Bundesliga</h3>
+<p>لیگ آلمان</p>
+</a>
 
-        <div class="card">
-            <div class="icon">🇮🇹</div>
-            <h3>Serie A</h3>
-            <p>لیگ ایتالیا</p>
-        </div>
+<a class="card" href="leagues.html">
+<div class="icon">🇮🇹</div>
+<h3>Serie A</h3>
+<p>لیگ ایتالیا</p>
+</a>
 
-        <div class="card">
-            <div class="icon">🇮🇷</div>
-            <h3>لیگ برتر ایران</h3>
-            <p>Persian Gulf Pro League</p>
-        </div>
+<a class="card" href="leagues.html">
+<div class="icon">🇮🇷</div>
+<h3>لیگ برتر ایران</h3>
+<p>Persian Gulf Pro League</p>
+</a>
 
-        <div class="card">
-            <div class="icon">🌍</div>
-            <h3>Champions League</h3>
-            <p>لیگ قهرمانان اروپا</p>
-        </div>
-    </div>
+<a class="card" href="leagues.html">
+<div class="icon">🌍</div>
+<h3>Champions League</h3>
+<p>لیگ قهرمانان اروپا</p>
+</a>
+
+</div>
 </section>
 
 <section id="news">
-    <h2>📰 اخبار فوتبال</h2>
-
-    <div class="cards">
-        <div class="card">
-            <div class="icon">🌍</div>
-            <h3>اخبار جهان</h3>
-            <p>جدیدترین اخبار فوتبال جهان</p>
-        </div>
-
-        <div class="card">
-            <div class="icon">🇮🇷</div>
-            <h3>اخبار ایران</h3>
-            <p>خبرهای تیم ملی و باشگاه‌های ایرانی</p>
-        </div>
-
-        <div class="card">
-            <div class="icon">🔄</div>
-            <h3>نقل‌وانتقالات</h3>
-            <p>خبرهای خرید و فروش بازیکنان</p>
-        </div>
-    </div>
+<h2>📰 اخبار فوتبال</h2>
+<div class="cards">
+<a class="card" href="news.html"><div class="icon">🌍</div><h3>اخبار جهان</h3><p>جدیدترین اخبار فوتبال جهان</p></a>
+<a class="card" href="news.html"><div class="icon">🇮🇷</div><h3>اخبار ایران</h3><p>خبرهای تیم ملی و باشگاه‌های ایرانی</p></a>
+<a class="card" href="news.html"><div class="icon">🔄</div><h3>نقل‌وانتقالات</h3><p>خبرهای خرید و فروش بازیکنان</p></a>
+</div>
 </section>
 
 <section id="teams">
-    <h2>⚽ باشگاه‌های محبوب</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Arsenal</h3>
-            <p>توپچی‌های لندن</p>
-        </div>
-
-        <div class="card">
-            <h3>Liverpool</h3>
-            <p>قرمزهای آنفیلد</p>
-        </div>
-
-        <div class="card">
-            <h3>Real Madrid</h3>
-            <p>پادشاهان اروپا</p>
-        </div>
-
-        <div class="card">
-            <h3>Esteghlal</h3>
-            <p>آبی‌های تهران</p>
-        </div>
-    </div>
+<h2>⚽ باشگاه‌های محبوب</h2>
+<div class="cards">
+<a class="card" href="teams.html"><h3>Arsenal</h3><p>توپچی‌های لندن</p></a>
+<a class="card" href="teams.html"><h3>Liverpool</h3><p>قرمزهای آنفیلد</p></a>
+<a class="card" href="teams.html"><h3>Real Madrid</h3><p>پادشاهان اروپا</p></a>
+<a class="card" href="teams.html"><h3>Esteghlal</h3><p>آبی‌های تهران</p></a>
+</div>
 </section>
 
 <section id="players">
-    <h2>⭐ ستاره‌های فوتبال</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Cristiano Ronaldo</h3>
-            <p>ستاره پرتغالی</p>
-        </div>
-
-        <div class="card">
-            <h3>Lionel Messi</h3>
-            <p>اسطوره آرژانتینی</p>
-        </div>
-
-        <div class="card">
-            <h3>Kylian Mbappé</h3>
-            <p>ستاره فرانسوی</p>
-        </div>
-
-        <div class="card">
-            <h3>Erling Haaland</h3>
-            <p>ماشین گلزنی نروژی</p>
-        </div>
-    </div>
+<h2>⭐ ستاره‌های فوتبال</h2>
+<div class="cards">
+<a class="card" href="players.html"><h3>Cristiano Ronaldo</h3><p>ستاره پرتغالی</p></a>
+<a class="card" href="players.html"><h3>Lionel Messi</h3><p>اسطوره آرژانتینی</p></a>
+<a class="card" href="players.html"><h3>Kylian Mbappé</h3><p>ستاره فرانسوی</p></a>
+<a class="card" href="players.html"><h3>Erling Haaland</h3><p>ماشین گلزنی نروژی</p></a>
+</div>
 </section>
 
 <section id="about">
-    <h2>درباره <span class="purple">ARMOND FOOTBALL</span></h2>
-    <p>
-        یک سایت فوتبالی برای عاشقان فوتبال؛
-        از لیگ ایران تا بزرگ‌ترین رقابت‌های جهان.
-    </p>
+<h2>درباره <span class="purple">ARMOND FOOTBALL</span></h2>
+<p>یک سایت فوتبالی برای عاشقان فوتبال؛ از لیگ ایران تا بزرگ‌ترین رقابت‌های جهان.</p>
 </section>
 
 </main>
 
 <footer>
-    <div>© 2026 ARMOND FOOTBALL</div>
-    <p>ساخته‌شده با عشق به فوتبال ⚽</p>
-    <p class="purple">ARMOND PROJECT</p>
+<div>© 2026 ARMOND FOOTBALL</div>
+<p>ساخته‌شده با عشق به فوتبال ⚽</p>
+<p class="purple">ARMOND PROJECT</p>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>

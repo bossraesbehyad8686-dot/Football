@@ -1,0 +1,76 @@
+
+/* ARMOND FOOTBALL */
+
+:root {
+  --background: #0d0d12;
+  --panel: #1b1b25;
+  --orange: #ff7628;
+  --purple: #a879ff;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--white);
+  font-family: Tahoma, sans-serif;
+  line-height: 1.8;
+}
+
+header {
+  background: var(--panel);
+  border-bottom: 2px solid var(--orange);
+}
+
+a {
+  transition: 0.2s;
+}
+
+a:hover {
+  color: var(--orange);
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--orange);
+}
+
+button {
+  cursor: pointer;
+}
+
+.btn {
+  background: var(--orange);
+  color: #111;
+  padding: 13px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.purple {
+  color: var(--purple);
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
